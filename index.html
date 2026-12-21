@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>pour mon bien-aimé</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Parisienne&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<audio id="musica" src="assets/musica.mp3" loop preload="auto"></audio>
+<div class="grao"></div><div class="barra cima"></div><div class="barra baixo"></div>
+<main>
+<!-- 1. Abertura -->
+<section class="cena abertura ativa">
+  <h1>pour mon<br><i>bien-aimé</i></h1>
+  <p class="mao">um filme pequeno, feito só pra você</p>
+  <button class="avancar" id="comecar">começar a sessão</button>
+</section>
+<!-- 2. Saudade -->
+<section class="cena noite">
+  <div class="janela"></div>
+  <div class="texto">
+    <h2>Que saudade de você.</h2>
+    <p>Não é uma saudade complicada. É vontade de te ver, de te ouvir falando pertinho, de olhar pro lado e você estar ali.</p>
+    <p>Mensagem ajuda, mas não tem o seu jeito inteiro. E é dele que eu sinto falta.</p>
+    <button class="avancar">continuar</button>
+  </div>
+</section>
+<!-- 3. Página de revista -->
+<section class="cena revista">
+  <h2>As coisas pequenas</h2>
+  <div class="colunas">
+    <p class="destaque">Com você, até o nada fica bom.</p>
+    <div>
+      <p>Eu gosto da sua companhia. Gosto de conversar sem pressa, de mudar de assunto no meio, de ficar um tempo sem falar nada e tudo bem.</p>
+      <p>Não precisa ser um dia enorme. Um tempinho sentado do seu lado já muda o meu.</p>
+      <p>E eu quero mais desses. Mais tarde que passa rápido, mais “fica só mais um pouco”, mais você.</p>
+      <button class="avancar">continuar</button>
+    </div>
+  </div>
+</section>
+<!-- 4. Quarta-feira -->
+<section class="cena quarta">
+  <div class="luz"></div>
+  <h2>quarta</h2>
+  <p>Só de saber que vou te ver, meu dia já melhora.</p>
+  <p>Quero chegar, te olhar, conversar com calma e aproveitar. Sem roteiro. O plano é ficar perto de você.</p>
+  <p class="mao">num café com gatos. eles que lutem pela sua atenção.</p>
+  <button class="avancar">continuar</button>
+</section>
+<!-- 5. Presente -->
+<section class="cena natal">
+  <h2>Tem uma coisa te esperando</h2>
+  <button id="presente" aria-label="Espiar o presente">
+    <span class="brilho"></span><span class="caixa"></span><span class="tampa"></span><span class="laco"></span>
+  </button>
+  <p id="dica" class="mao" aria-live="polite">pode tocar no laço</p>
+  <p>Escolhi pensando em você, do começo ao fim. Não é sobre preço: é sobre eu ter olhado pra uma coisa e pensado “isso é pra ela”.</p>
+  <p>Quero muito te entregar e ver a sua cara.</p>
+  <button class="avancar">última cena</button>
+</section>
+<!-- 6. Final -->
+<section class="cena fim"><h2>YOU ARE MY DESTINY</h2></section>
+</main>
+<div id="player" hidden>
+  <button id="tocar" aria-label="Tocar ou pausar">❚❚</button>
+  <div><b>Assassinos da Saudade</b><small>Baco Exu do Blues</small></div>
+  <input id="volume" type="range" min="0" max="1" step="0.05" value="0.8" aria-label="Volume">
+</div>
+<script src="script.js"></script>
+</body>
+</html>
